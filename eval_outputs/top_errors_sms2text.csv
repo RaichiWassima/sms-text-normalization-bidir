@@ -1,0 +1,31 @@
+source,reference,prediction,bleu_sentence
+sis djà arrvé,je suis déjà arrivé,sis djà arrvé,0.0
+te rappl pls trd,je te rappelle plus tard,te rappl s'il te plaît trd,8.116697886877475
+te rappel pls trd,je te rappelle plus tard,te rappel s'il te plaît trd,8.116697886877475
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rppl pls tard,je te rappelle plus tard,te rppl s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rpplle pls tard,je te rappelle plus tard,te rpplle s'il te plaît tard,9.652434877402245
+te rappl pls tard,je te rappelle plus tard,te rappl s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappl pls tard,je te rappelle plus tard,te rappl s'il te plaît tard,9.652434877402245
+te rappl pls tard,je te rappelle plus tard,te rappl s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rpplle pls tard,je te rappelle plus tard,te rpplle s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rapplle pls tard,je te rappelle plus tard,te rapplle s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+te rappel pls tard,je te rappelle plus tard,te rappel s'il te plaît tard,9.652434877402245
+à qlle h 2 arrves,à quelle heure tu arrives,à qlle h 2 arrves,10.682175159905848
+sis devnt la maisn,je suis devant la maison,sis devnt la maisn,12.44023474812678
+à qulle here tu arrivs,à quelle heure tu arrives,à qulle here tu arrivs,12.703318703865365
+à qelle h t arrivs,à quelle heure tu arrives,à qelle h tu arrivs,12.703318703865365
+à qlle h t arrvs,à quelle heure tu arrives,à qlle h tu arrvs,12.703318703865365

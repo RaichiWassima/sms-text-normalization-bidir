@@ -1,0 +1,133 @@
+{
+  "mode": "text2sms",
+  "num_examples": 10137,
+  "BLEU_corpus": 30.220324972312955,
+  "BLEU_precisions": [
+    79.70109723798714,
+    65.22342217378382,
+    52.85468368957108,
+    43.933489217978696
+  ],
+  "BLEU_bp": 0.5126988767767378,
+  "chrF2": 50.070878722332345,
+  "BLEU_sentence_mean": 37.697610013523835,
+  "BLEU_sentence_median": 30.213753973567677,
+  "files": {
+    "preds_csv": "eval_outputs\\preds_text2sms.csv",
+    "top_errors_csv": "eval_outputs\\top_errors_text2sms.csv"
+  },
+  "analysis": {
+    "buckets_by_length": [
+      {
+        "_src_bucket": "16–30",
+        "count": 9647,
+        "mean": 36.3621478787474,
+        "median": 30.213753973567677
+      },
+      {
+        "_src_bucket": "≤15",
+        "count": 490,
+        "mean": 63.989861471050865,
+        "median": 100.00000000000004
+      }
+    ],
+    "buckets_has_digit": [
+      {
+        "has_digit": false,
+        "count": 10137,
+        "mean": 37.697610013523835,
+        "median": 30.213753973567677
+      }
+    ],
+    "buckets_has_ambiguity": [
+      {
+        "has_ambig": false,
+        "count": 10137,
+        "mean": 37.697610013523835,
+        "median": 30.213753973567677
+      }
+    ],
+    "top_missing_reference_tokens": [
+      [
+        "je",
+        1741
+      ],
+      [
+        "t",
+        1433
+      ],
+      [
+        "suis",
+        747
+      ],
+      [
+        "tu",
+        650
+      ],
+      [
+        "à",
+        535
+      ],
+      [
+        "cmnt",
+        473
+      ],
+      [
+        "apl",
+        470
+      ],
+      [
+        "peux",
+        444
+      ],
+      [
+        "ce",
+        435
+      ],
+      [
+        "te",
+        425
+      ],
+      [
+        "voit",
+        405
+      ],
+      [
+        "es",
+        367
+      ],
+      [
+        "fais",
+        349
+      ],
+      [
+        "koi",
+        340
+      ],
+      [
+        "la",
+        316
+      ],
+      [
+        "déjà",
+        302
+      ],
+      [
+        "en",
+        280
+      ],
+      [
+        "sis",
+        277
+      ],
+      [
+        "venir",
+        272
+      ],
+      [
+        "sus",
+        268
+      ]
+    ]
+  }
+}

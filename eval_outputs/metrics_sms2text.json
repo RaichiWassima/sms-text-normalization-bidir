@@ -1,0 +1,145 @@
+{
+  "mode": "sms2text",
+  "num_examples": 10137,
+  "BLEU_corpus": 61.62831217254229,
+  "BLEU_precisions": [
+    85.3302097278001,
+    71.34042614537381,
+    57.822048398924466,
+    50.01041016031647
+  ],
+  "BLEU_bp": 0.9514416814282058,
+  "chrF2": 79.6739600509593,
+  "BLEU_sentence_mean": 65.14714593487305,
+  "BLEU_sentence_median": 66.87403049764218,
+  "files": {
+    "preds_csv": "eval_outputs\\preds_sms2text.csv",
+    "top_errors_csv": "eval_outputs\\top_errors_sms2text.csv"
+  },
+  "analysis": {
+    "buckets_by_length": [
+      {
+        "_src_bucket": "16–30",
+        "count": 7099,
+        "mean": 64.84092104829494,
+        "median": 66.87403049764218
+      },
+      {
+        "_src_bucket": "≤15",
+        "count": 3038,
+        "mean": 65.86271225146885,
+        "median": 59.460355750136046
+      }
+    ],
+    "buckets_has_digit": [
+      {
+        "has_digit": false,
+        "count": 9582,
+        "mean": 64.27585195744389,
+        "median": 66.87403049764218
+      },
+      {
+        "has_digit": true,
+        "count": 555,
+        "mean": 80.18991871275838,
+        "median": 100.00000000000004
+      }
+    ],
+    "buckets_has_ambiguity": [
+      {
+        "has_ambig": false,
+        "count": 5131,
+        "mean": 56.67613093968896,
+        "median": 54.75182535069452
+      },
+      {
+        "has_ambig": true,
+        "count": 5006,
+        "mean": 73.82968247907795,
+        "median": 100.00000000000004
+      }
+    ],
+    "top_missing_reference_tokens": [
+      [
+        "je",
+        2395
+      ],
+      [
+        "suis",
+        689
+      ],
+      [
+        "comment",
+        511
+      ],
+      [
+        "appeler",
+        503
+      ],
+      [
+        "heure",
+        498
+      ],
+      [
+        "rappelle",
+        495
+      ],
+      [
+        "peux",
+        415
+      ],
+      [
+        "maison",
+        344
+      ],
+      [
+        "venir",
+        287
+      ],
+      [
+        "fais",
+        243
+      ],
+      [
+        "université",
+        174
+      ],
+      [
+        "voit",
+        149
+      ],
+      [
+        "devant",
+        142
+      ],
+      [
+        "retard",
+        140
+      ],
+      [
+        "arrives",
+        137
+      ],
+      [
+        "veux",
+        133
+      ],
+      [
+        "quelle",
+        132
+      ],
+      [
+        "vais",
+        130
+      ],
+      [
+        "soir",
+        114
+      ],
+      [
+        "route",
+        107
+      ]
+    ]
+  }
+}

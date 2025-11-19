@@ -1,0 +1,31 @@
+source,reference,prediction,bleu_sentence
+je suis devant la maison,suis devant la mison,,0.0
+je suis en route,suis en rte,,0.0
+je veux te dire quelque chose,je veux te dire qqch,,0.0
+tu peux venir maintenant,t peux venir mtnt,,0.0
+je suis devant la maison,suis devant la maison,,0.0
+tu fais quoi ce soir,t fais koi ce soir,,0.0
+je suis en route,je sis en route,,0.0
+à quelle heure tu arrives,à quelle h t arrives,,0.0
+je rentre à la maison,rentre à la maison,,0.0
+merci beaucoup pour ton aide,merci bcp pr ton ade,,0.0
+je suis avec mes amis,suis avc mes amis,,0.0
+tu peux venir maintenant,t peux venir mtnt,,0.0
+je suis devant la maison,ss devant la maison,,0.0
+on se voit demain,on se vit 2m1,,0.0
+salut tu fais quoi,salut t fais koi,,0.0
+merci beaucoup pour ton aide,thx beaucoup pr ton aide,,0.0
+tu fais quoi ce soir,t fais quoi ce soir,,0.0
+tu fais quoi ce soir,t fais koi ce soir,,0.0
+tu peux m appeler,t peux m apl,,0.0
+est ce que tu es libre,est ce que t es libre,,0.0
+on se voit demain,on se vt 2m1,,0.0
+merci beaucoup pour ton aide,merci bcp pr ton ade,,0.0
+tu peux venir maintenant,t peux venir mtnt,,0.0
+on se voit demain,on se vt 2m1,,0.0
+je ne peux pas venir,je ne pex pas venr,,0.0
+salut tu fais quoi,slt tu fais koi,,0.0
+merci beaucoup pour ton aide,thx bcp pr ton aide,,0.0
+je rentre à la maison,rentre à la msn,,0.0
+je veux te dire quelque chose,je veux te dire qqch,,0.0
+je suis devant la maison,je suis devant la mason,,0.0
